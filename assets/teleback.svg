@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 40 40" role="img"><title>Teleback</title>
+<style>
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.24}}
+@keyframes fly{0%,77%{opacity:0;transform:translate(0,-6px)}80%{opacity:1}94%,100%{opacity:0;transform:translate(-68px,28px)}}
+@keyframes look{0%,32%,100%{transform:translateX(0)}40%,49%{transform:translateX(2px)}63%,78%{transform:translateX(-2px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:no-preference){
+.a{animation:pulse 3s ease-in-out infinite}.b{animation:pulse 4s -2s infinite}.c{animation:pulse 2s -1s infinite}
+.fly{animation:fly 9s linear infinite}.look{animation:look 8s ease-in-out infinite}.spin{animation:spin 24s linear infinite;transform-origin:20px 20px}.float{animation:float 3s ease-in-out infinite}
+}</style><defs><linearGradient id="t" x2=".3" y2="1"><stop stop-color="#121739"/><stop offset="1" stop-color="#4f3773"/></linearGradient></defs><rect width="40" height="40" rx="6" fill="url(#t)"/><g shape-rendering="crispEdges"><g class="a"><rect x="6" y="8" width="1" height="3" fill="#ffb490" /><rect x="5" y="9" width="3" height="1" fill="#ffb490" /><rect x="33" y="29" width="1" height="3" fill="#ffe2ba" /><rect x="32" y="30" width="3" height="1" fill="#ffe2ba" /></g><g class="b"><rect x="30" y="4" width="1" height="3" fill="#c1dfff" /><rect x="29" y="5" width="3" height="1" fill="#c1dfff" /><rect x="10" y="32" width="1" height="1" fill="#cfb1ff" /></g><g class="float"><path fill="#fff4db" d="M5 19L34 7L27 32L18 25L14 29L13 22Z" /><path fill="#9d82dc" d="M13 22L30 11L17 24L14 29Z" /><path fill="#94ddfc" d="M17 24L27 32L34 7Z" /><path fill="#6765b0" d="M17 24L20 26L14 29Z" /></g><rect x="4" y="26" width="6" height="1" fill="#ffb282" /><rect x="7" y="29" width="4" height="1" fill="#fb857e" /><rect x="3" y="29" width="2" height="1" fill="#fb857e" /></g></svg>
